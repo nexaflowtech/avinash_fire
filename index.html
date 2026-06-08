@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avinash Fire ERP Blueprint</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',sans-serif;background:#f4f6f9;color:#1a1a2e;padding:24px}
+h1{text-align:center;font-size:18px;font-weight:600;color:#1a1a2e;margin-bottom:6px}
+.sub{text-align:center;font-size:12px;color:#666;margin-bottom:20px}
+.legend{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:22px}
+.leg{display:flex;align-items:center;gap:5px;font-size:11px;color:#444}
+.dot{width:11px;height:11px;border-radius:3px}
+.section-label{text-align:center;font-size:11px;color:#999;letter-spacing:.5px;text-transform:uppercase;margin:14px 0 10px;border-top:1px dashed #ccc;padding-top:12px}
+.row{display:flex;gap:12px;justify-content:center;margin-bottom:10px;flex-wrap:wrap}
+.box{border-radius:8px;padding:10px 14px;min-width:180px;flex:1;max-width:210px;border-width:1px;border-style:solid;position:relative}
+.box .title{font-size:13px;font-weight:600;margin-bottom:3px}
+.box .desc{font-size:10.5px;opacity:.8}
+/* Colors */
+.teal{background:#E1F5EE;border-color:#0F6E56;color:#085041}
+.teal .desc{color:#0F6E56}
+.blue{background:#E6F1FB;border-color:#185FA5;color:#0C447C}
+.blue .desc{color:#185FA5}
+.purple{background:#EEEDFE;border-color:#534AB7;color:#3C3489}
+.purple .desc{color:#534AB7}
+.amber{background:#FAEEDA;border-color:#854F0B;color:#633806}
+.amber .desc{color:#854F0B}
+.coral{background:#FAECE7;border-color:#993C1D;color:#711B13}
+.coral .desc{color:#993C1D}
+.pink{background:#FBEAF0;border-color:#993556;color:#72243E}
+.pink .desc{color:#993556}
+/* Complexity row */
+.comp-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:6px}
+.badge{border-radius:8px;padding:8px 14px;font-size:12px;font-weight:600;text-align:center;border:1px solid}
+.b-low{background:#C0DD97;border-color:#3B6D11;color:#27500A}
+.b-high{background:#FAC775;border-color:#854F0B;color:#633806}
+.b-vhigh{background:#F0997B;border-color:#993C1D;color:#711B13}
+.b-future{background:#AFA9EC;border-color:#534AB7;color:#26215C}
+.badge small{display:block;font-weight:400;font-size:10px;margin-top:2px}
+.arrow-row{text-align:center;color:#aaa;font-size:18px;line-height:1;margin:2px 0}
+footer{text-align:center;font-size:10.5px;color:#aaa;margin-top:18px;padding-top:12px;border-top:1px dashed #ccc}
+</style>
+</head>
+<body>
+
+<h1>Avinash Fire Protection Systems — Master AI ERP Blueprint</h1>
+<p class="sub">ERPNext · Frappe · PostgreSQL · OCR · WhatsApp Automation · Goldshine Integration</p>
+
+<div class="legend">
+  <div class="leg"><div class="dot" style="background:#1D9E75"></div>Inventory & Stock</div>
+  <div class="leg"><div class="dot" style="background:#378ADD"></div>Dispatch & Delivery</div>
+  <div class="leg"><div class="dot" style="background:#7F77DD"></div>Sales & CRM</div>
+  <div class="leg"><div class="dot" style="background:#BA7517"></div>Finance & Purchase</div>
+  <div class="leg"><div class="dot" style="background:#D85A30"></div>HR & Admin</div>
+  <div class="leg"><div class="dot" style="background:#D4537E"></div>AI / Integrations</div>
+</div>
+
+<!-- SECTION 1 -->
+<div class="section-label">📦 Inventory & Stock Management</div>
+<div class="row">
+  <div class="box teal"><div class="title">Inventory & Warehouse</div><div class="desc">3 stores: Main · Fab · Site<br>500+ items · stock valuation</div></div>
+  <div class="box teal"><div class="title">Stock Incoming (GRN)</div><div class="desc">PO → Supplier invoice → AI scan<br>Auto stock update</div></div>
+  <div class="box teal"><div class="title">Warehouse Transfers</div><div class="desc">Main → Fabrication → Site<br>Item-wise history</div></div>
+</div>
+<div class="arrow-row">↓</div>
+<div class="row">
+  <div class="box teal"><div class="title">Material Issue & Return</div><div class="desc">Project-wise issue/return<br>Full audit trail</div></div>
+  <div class="box teal"><div class="title">Purchase Management</div><div class="desc">Low stock alerts · PO<br>Approval workflow · suppliers</div></div>
+</div>
+
+<!-- SECTION 2 -->
+<div class="section-label">🚚 Dispatch & Delivery</div>
+<div class="row">
+  <div class="box blue"><div class="title">Stock Outgoing</div><div class="desc">Project dispatch · challan gen<br>Vehicle & driver allocation</div></div>
+  <div class="box blue"><div class="title">Dispatch Photo Proof</div><div class="desc">Photos · GPS · driver · challan<br>Stored per dispatch</div></div>
+  <div class="box blue"><div class="title">Daily Dispatch Tracking</div><div class="desc">Inward · outward · pending<br>Warehouse-wise reports</div></div>
+</div>
+<div class="arrow-row">↓</div>
+<div class="row">
+  <div class="box blue"><div class="title">Delivery Confirmation</div><div class="desc">Client sign · site photos<br>Upload via mobile app</div></div>
+  <div class="box blue"><div class="title">Theft Control System</div><div class="desc">Every movement: employee<br>vehicle · GPS · timestamp · photo</div></div>
+</div>
+
+<!-- SECTION 3 -->
+<div class="section-label">💼 Sales, CRM & Collections</div>
+<div class="row">
+  <div class="box purple"><div class="title">Lead Management</div><div class="desc">Leads · quotes · negotiations<br>Won/lost · follow-up history</div></div>
+  <div class="box purple"><div class="title">Sales Team DSR</div><div class="desc">Daily report · client details<br>Meeting notes · mobile submit</div></div>
+  <div class="box purple"><div class="title">Client Visit Proof</div><div class="desc">Mandatory GPS + photos<br>Attached to every DSR</div></div>
+</div>
+<div class="arrow-row">↓</div>
+<div class="row">
+  <div class="box purple"><div class="title">Sales Dashboard</div><div class="desc">Daily visits · pipeline<br>Conversion ratio · team KPI</div></div>
+  <div class="box amber"><div class="title">Client Payment Reminders</div><div class="desc">Auto WhatsApp + email<br>Overdue & pending balances</div></div>
+  <div class="box amber"><div class="title">Goldshine Integration</div><div class="desc">Import Excel exports<br>Receivables · payment tracking</div></div>
+</div>
+
+<!-- SECTION 4 -->
+<div class="section-label">🧑‍💼 HR, Attendance & Director View</div>
+<div class="row">
+  <div class="box coral"><div class="title">Employee Attendance</div><div class="desc">Selfie + GPS · check-in/out<br>Leave requests · site-wise</div></div>
+  <div class="box coral"><div class="title">Director Dashboard</div><div class="desc">Sales · collections · stock value<br>Low stock · profitability · O/S</div></div>
+</div>
+
+<!-- SECTION 5 -->
+<div class="section-label">🤖 AI & Tech Stack</div>
+<div class="row">
+  <div class="box pink"><div class="title">AI Invoice Scanning</div><div class="desc">Photo → OCR → supplier<br>item · rate · GST · auto update</div></div>
+  <div class="box pink"><div class="title">WhatsApp Automation</div><div class="desc">Payment reminders<br>Dispatch & delivery alerts</div></div>
+  <div class="box pink"><div class="title">Mobile App (PWA)</div><div class="desc">Attendance · DSR · proofs<br>Web + Android/iOS</div></div>
+</div>
+
+<!-- COMPLEXITY -->
+<div class="section-label">📊 Module Complexity Overview</div>
+<div class="comp-row">
+  <div class="badge b-low">Medium Complexity<small>Inventory · Attendance · HR</small></div>
+  <div class="badge b-high">High Complexity<small>Sales CRM · Dispatch · GRN</small></div>
+  <div class="badge b-vhigh">Very High<small>AI Invoice · Theft Control</small></div>
+  <div class="badge b-future">Future Scope<small>QR · Face Recog · AI Forecast<br>Voice entry · Vendor scoring</small></div>
+</div>
+
+<footer>20 employees · 3 warehouses · ERPNext Community + PostgreSQL + OCR + Goldshine + WhatsApp</footer>
+
+</body>
+</html>
